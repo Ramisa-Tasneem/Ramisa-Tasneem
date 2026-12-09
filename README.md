@@ -77,3 +77,11 @@ I am a Computer Science and Engineering student at **Ahsanullah University of Sc
 - 📄 **Publication:** Accepted Paper at *International Conference on Computer and Information Technology (ICCIT 2026)*
 - 🏅 **Finalist:** *FTC 4.0* (National Undergraduate Case-Solving Competition, CUET IEEE)
 - 🏅 **Finalist:** *Oscillion* (AUST IEEE Student Branch)
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
