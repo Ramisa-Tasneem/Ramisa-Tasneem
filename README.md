@@ -1,87 +1,105 @@
 <div align="center">
 
-# Hi, I'm Ramisa Tasneem 👋
+<img width="100%" alt="Ramisa Tasneem" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E8C,100:1B6A79&height=230&section=header&text=Ramisa%20Tasneem&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Machine%20learning%20researcher&descSize=19&descAlignY=58" />
 
-**Full-Stack Developer & Machine Learning Researcher**  
-CSE Final-Year Student at AUST (Graduating Dec 2026) · Based in Dhaka, Bangladesh
+<a href="https://github.com/Ramisa-Tasneem">
+  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1100&color=4C8DDB&center=true&vCenter=true&width=700&height=40&lines=Final-year+CSE+student+at+AUST;Building+a+finance+system+at+Edifice+Consultancy;Paper+accepted+at+ICCIT+2026" />
+</a>
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramisa-tasneem-32a774293/)
 [![Email](https://img.shields.io/badge/Email-tramisa1010%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tramisa1010@gmail.com)
 
 </div>
 
----
+<br/>
 
-### 🚀 About Me
-I am a Computer Science and Engineering student at **Ahsanullah University of Science and Technology (AUST)** focused on translating real-world business workflows and industrial data into practical software solutions. 
+## About
 
-- 💼 **Currently:** Full-Stack Developer Intern at **Edifice Consultancy**, building an internal finance management platform.
-- 🔬 **Research:** Published/accepted researcher at **ICCIT 2026** working on ML-driven predictive maintenance for power plant generators.
-- 🏆 **Competitions:** National Finalist at **FTC 4.0** (CUET IEEE) and **Oscillion** (AUST IEEE).
-- 🌱 **Open to:** Full-time Software Engineering, Full-Stack Development, and Applied ML/Data roles starting January 2027.
+I am a Computer Science and Engineering student at **Ahsanullah University of Science and Technology (AUST)**, graduating in December 2026. I turn real business workflows and industrial data into working software.
 
----
+- **Now:** Finance Management System Developer (Intern) at **Edifice Consultancy**
+- **Research:** paper on machine-learning predictive maintenance for power plant generators, **accepted at ICCIT 2026**
+- **Competitions:** finalist at **FTC 4.0** (national, CUET IEEE) and **Oscillion** (AUST IEEE Student Branch)
+- **Open to:** internships and graduate roles in software engineering, full-stack development and applied ML or data
 
-### 💼 Experience
+<br/>
 
-**Finance Management System Developer (Intern) · Edifice Consultancy**  
+## Experience
+
+**Finance Management System Developer (Intern)**, Edifice Consultancy  
 *Sep 2026 – Dec 2026*
-- Building **Edifin**, a full-stack finance management system replacing manual Excel-based bank and cash ledger records.
-- Designed and implemented role-based access control, receipt/memo image uploads, and automated adjustment alerts.
-- Collaborating in a two-developer engineering workflow on shared backend schemas and REST endpoints.
-- **Stack:** `Next.js` `MongoDB` `Node.js` `JavaScript` `Git`
 
----
+- Building **Edifin**, a full-stack system that replaces Excel-based bank and cash records.
+- Defined user roles, memo-image uploads and automatic adjustment alerts with my mentor.
+- Work with a second developer on shared backend data.
 
-### 🛠️ Featured Projects
+`Next.js` `MongoDB` `Node.js` `JavaScript` `Git`
 
-#### 1. Edifin — Enterprise Finance & Ledger Management System *(Private Production Repo)*
-> **What it is:** A full-stack web application built for Edifice Consultancy to digitize daily bank and cash accounting, eliminate manual spreadsheet errors, and flag financial discrepancies automatically.  
-> **My Role:** Architected user role permissions, memo-image upload pipelines, and automated balance adjustment alerts alongside a co-developer.  
-> **Tech Stack:** `Next.js` · `MongoDB` · `Node.js` · `JavaScript`  
-> *(Note: Source code is proprietary to Edifice Consultancy; architecture walkthrough available upon request.)*
+<br/>
 
-#### 2. Power Plant Predictive Maintenance (RUL & Failure Prediction) *(ICCIT 2026)*
-> **What it is:** An end-to-end machine learning pipeline analyzing real-world industrial sensor and alarm logs to predict power plant generator failures and estimate Remaining Useful Life (RUL).  
-> **Key Highlights:** Evaluated gradient boosting and deep sequence architectures (**LightGBM, CatBoost, TCN, LSTM**) on noisy time-series plant data. Paper accepted at **ICCIT 2026**.  
-> **Tech Stack:** `Python` · `LightGBM` · `CatBoost` · `PyTorch / TensorFlow (TCN, LSTM)` · `Pandas`  
-> 🔗 [View Repository](#) *(Add your public thesis repo link here)*
+## Projects
 
-#### 3. TutorMatch — Tuition Discovery & Matching Platform
-> **What it is:** A two-sided web marketplace connecting students and parents with verified tutors based on subject, schedule availability, and hourly budget.  
-> **My Role:** Engineered the client-side React frontend—including authentication flows, tutor profile management, multi-filter tuition search, and application tracking—integrated with a Laravel REST API.  
-> **Tech Stack:** `React` · `Laravel` · `MySQL` · `REST APIs` · `Figma`  
-> 🔗 [View Repository](#) *(Add your TutorMatch repo link here)*
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>Edifin</h4>
+      <sub>Finance management system</sub>
+      <p>Replaces Excel-based bank and cash ledgers with role-based access, memo-image uploads and alerts when an adjustment is not cleared on time.</p>
+      <p><code>Next.js</code> <code>MongoDB</code> <code>Node.js</code></p>
+      <sub>Internal tool for Edifice Consultancy. Source is private; an architecture walkthrough is available on request.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Predictive maintenance</h4>
+      <sub>Failure and remaining useful life · ICCIT 2026</sub>
+      <p>Predicts generator failure and remaining useful life from real power plant sensor and alarm data, comparing LightGBM, CatBoost, TCN and LSTM models.</p>
+      <p><code>Python</code> <code>LightGBM</code> <code>CatBoost</code> <code>Pandas</code></p>
+      <!-- Add your repository link here once it is public:
+      <sub><a href="https://github.com/Ramisa-Tasneem/REPO-NAME">View repository</a></sub> -->
+    </td>
+    <td width="33%" valign="top">
+      <h4>TutorMatch</h4>
+      <sub>Tutor and student matching platform</sub>
+      <p>Tutors find and apply for tuitions; students and parents search for tutors by subject, availability and price. I built the React frontend.</p>
+      <p><code>React</code> <code>Laravel API</code> <code>Figma</code></p>
+      <!-- Add your repository link here:
+      <sub><a href="https://github.com/Ramisa-Tasneem/REPO-NAME">View repository</a></sub> -->
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-### 🧰 Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` `JavaScript` `C++` `C` |
-| **Frontend** | `React` `Next.js` `HTML5` `CSS3` `Figma` |
-| **Backend & APIs** | `Node.js` `Express.js` `Laravel` `REST APIs` |
-| **Databases** | `MongoDB` `MySQL` |
-| **ML & Data** | `LightGBM` `CatBoost` `LSTM` `TCN` `Pandas` `NumPy` |
-| **Tools & DevOps** | `Git` `GitHub` `Vercel` |
-
----
-
-### 📊 GitHub Activity & Achievements
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ramisa-Tasneem&theme=default&hide_border=true" alt="GitHub Streak" />
-</div>
-
-- 📄 **Publication:** Accepted Paper at *International Conference on Computer and Information Technology (ICCIT 2026)*
-- 🏅 **Finalist:** *FTC 4.0* (National Undergraduate Case-Solving Competition, CUET IEEE)
-- 🏅 **Finalist:** *Oscillion* (AUST IEEE Student Branch)
+## Tech stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img alt="Tech stack" src="https://skillicons.dev/icons?i=py,js,cpp,c,react,nextjs,nodejs,express,laravel,mongodb,mysql,git,github,vercel,figma&perline=8" />
 </div>
+
+<br/>
+
+## Achievements
+
+- **Paper accepted**, International Conference on Computer and Information Technology (ICCIT 2026)
+- **Finalist**, FTC 4.0, national undergraduate case-solving competition (CUET IEEE)
+- **Finalist**, Oscillion (AUST IEEE Student Branch)
+- **Certification:** AI-Driven Digital Marketing, Swiss Contact
+
+<br/>
+
+## Activity
+
+<div align="center">
+
+<img alt="3D contribution calendar" src="./profile-3d-contrib/profile-green-animate.svg" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Ramisa-Tasneem/Ramisa-Tasneem/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E8C,100:1B6A79&height=110&section=footer" />
