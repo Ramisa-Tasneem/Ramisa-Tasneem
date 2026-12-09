@@ -5,7 +5,7 @@
 **Full-Stack Developer & Machine Learning Researcher**  
 CSE Final-Year Student at AUST (Graduating Dec 2026) · Based in Dhaka, Bangladesh
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramisa-tasneem-32a774293/)
 [![Email](https://img.shields.io/badge/Email-tramisa1010%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tramisa1010@gmail.com)
 
 </div>
